@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Moderations-Timer</string>
+
+    <string name="speaking_time">Redezeit</string>
+    <string name="open_timer">Timer öffnen</string>
+    <string name="show_clock">Uhr anzeigen</string>
+    <string name="resume_timer">Zurück zum Timer (%1$s)</string>
+
+    <string name="section_warnings">Farbwarnungen</string>
+    <string name="amber_from">Gelb ab</string>
+    <string name="red_from">Rot ab</string>
+    <string name="off">Aus</string>
+
+    <string name="section_signals">Signale</string>
+    <string name="flash_at_zero">Blinken bei null</string>
+    <string name="vibration">Vibration</string>
+    <string name="sound">Gong</string>
+    <string name="test">Testen</string>
+    <string name="signals_hint">Ein Signal bei Gelb, zwei bei Rot, drei bei null.</string>
+
+    <string name="section_display">Anzeige</string>
+    <string name="colours">Farben</string>
+    <string name="theme_traffic">Ampel</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_colorblind">Farbenblind-sicher</string>
+    <string name="digits">Ziffern</string>
+    <string name="font_classic">Klassisch</string>
+    <string name="font_condensed">Schmal</string>
+    <string name="font_mono">Mono</string>
+    <string name="progress_bar">Fortschrittsbalken</string>
+    <string name="full_brightness">Volle Helligkeit während der Anzeige</string>
+    <string name="clock_seconds">Sekunden bei der Uhr</string>
+
+    <string name="section_messages">Nachrichten an die Redner</string>
+    <string name="message_n">Nachricht %1$d</string>
+    <string name="default_msg_1">Noch 1 Minute</string>
+    <string name="default_msg_2">Bitte zum Schluss kommen</string>
+    <string name="default_msg_3">Die Zeit ist um</string>
+    <string name="default_msg_4">Letzte Frage</string>
+
+    <string name="section_remote">Diskrete Steuerung</string>
+    <string name="volume_keys">Lautstärketasten steuern den Timer</string>
+    <string name="remote_hint">Doppeltippen startet oder pausiert. Ein Präsentations-Clicker oder eine Bluetooth-Tastatur geht auch: Weiter oder Leertaste startet und pausiert, Zurück gibt eine Minute dazu. Mit dem Schalter startet und pausiert Lauter, Leiser gibt eine Minute dazu.</string>
+
+    <string name="overtime">ÜBERZOGEN</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="message">Nachricht</string>
+    <string name="hide_message">Nachricht ausblenden</string>
+    <string name="close">Schließen</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="tap_hint">Tippen: Steuerung · Doppeltippen: Start / Pause</string>
+</resources>

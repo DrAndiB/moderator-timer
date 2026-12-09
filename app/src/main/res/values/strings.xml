@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Moderator Timer</string>
+
+    <string name="speaking_time">Speaking time</string>
+    <string name="open_timer">Open timer</string>
+    <string name="show_clock">Show clock</string>
+    <string name="resume_timer">Back to the timer (%1$s)</string>
+
+    <string name="section_warnings">Colour warnings</string>
+    <string name="amber_from">Amber from</string>
+    <string name="red_from">Red from</string>
+    <string name="off">Off</string>
+
+    <string name="section_signals">Signals</string>
+    <string name="flash_at_zero">Flash at zero</string>
+    <string name="vibration">Vibration</string>
+    <string name="sound">Gong</string>
+    <string name="test">Test</string>
+    <string name="signals_hint">One signal at amber, two at red, three at zero.</string>
+
+    <string name="section_display">Display</string>
+    <string name="colours">Colours</string>
+    <string name="theme_traffic">Traffic light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_colorblind">Colour-blind safe</string>
+    <string name="digits">Digits</string>
+    <string name="font_classic">Classic</string>
+    <string name="font_condensed">Condensed</string>
+    <string name="font_mono">Mono</string>
+    <string name="progress_bar">Progress bar</string>
+    <string name="full_brightness">Full brightness while showing</string>
+    <string name="clock_seconds">Seconds on the clock</string>
+
+    <string name="section_messages">Messages for the speaker</string>
+    <string name="message_n">Message %1$d</string>
+    <string name="default_msg_1">1 minute left</string>
+    <string name="default_msg_2">Please wrap up</string>
+    <string name="default_msg_3">Time\'s up</string>
+    <string name="default_msg_4">Last question</string>
+
+    <string name="section_remote">Discreet control</string>
+    <string name="volume_keys">Volume keys control the timer</string>
+    <string name="remote_hint">Double-tap the screen to start or pause. A presentation clicker or Bluetooth keyboard works as well: Next or Space starts and pauses, Previous adds a minute. With the switch on, volume up starts and pauses and volume down adds a minute.</string>
+
+    <string name="overtime">OVER TIME</string>
+    <string name="reset">Reset</string>
+    <string name="message">Message</string>
+    <string name="hide_message">Hide message</string>
+    <string name="close">Close</string>
+    <string name="start">Start</string>
+    <string name="pause">Pause</string>
+    <string name="tap_hint">Tap: controls · Double-tap: start / pause</string>
+</resources>
